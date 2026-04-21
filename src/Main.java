@@ -87,6 +87,9 @@ public class Main {
             {
                 charge=charge+2;
             }
+
+
+
             if(overheats>3)
             {
                 System.out.println("Экстренное завершение зарядки, перегревов "+overheats+". Текущий заряд "+charge+"%");
