@@ -75,8 +75,11 @@ public class Main {
         int charge =20;
         int minute=0;
         int overheats =0;
+
         while (charge<100){
+
             minute++;
+
             if (minute%10==0){
                 overheats++;
                 System.out.println("Перегрев, зарядка остановлена на 2 минуты");
